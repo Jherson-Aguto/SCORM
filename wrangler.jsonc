@@ -1,0 +1,7 @@
+{
+ "name":"scorm-report-helper",
+ "compatibility_date":"2026-05-01",
+ "assets":{"directory":"./site"},
+ "routes":[{"pattern":"scorm.jhersonaguto.dev","custom_domain":true}],
+ "workers_dev":false
+}

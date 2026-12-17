@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>SCORM Report Helper</title>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#f2f6fa;color:#183049;font:15px/1.45 system-ui}
+header{background:#103450;color:white;padding:22px 24px}h1{font-size:24px;margin:4px 0}
+header small{color:#8fe4d9;font-weight:700;letter-spacing:2px}
+main{padding:18px}section{background:white;border:1px solid #dae3eb;border-radius:14px;padding:17px;margin-bottom:14px}
+p{margin:6px 0 12px}label,b{font-weight:650}input,button{font:inherit;accent-color:#007366}
+input[type=text]{display:block;width:100%;margin:6px 0 14px;border:1px solid #a8bbcb;border-radius:6px;padding:10px}
+button{border:0;border-radius:8px;background:#007366;color:white;font-weight:bold;padding:11px 14px;cursor:pointer;width:100%;margin:5px 0}
+button:disabled{opacity:.55;cursor:wait}.light{background:#e6f2f7;color:#145274}
+#list{max-height:210px;overflow:auto;margin:8px 0 12px}#list label{display:flex;gap:7px;align-items:start;padding:9px 0;border-top:1px solid #dee8f0;font-size:14px;font-weight:500}
+small{color:#53697f}progress{width:100%;accent-color:#007366}#status{overflow-wrap:anywhere}summary{cursor:pointer}
+</style>
+<header><small>STI eLMS &nbsp; / &nbsp; SCORM</small><h1>Progress report</h1>Save completed activities to Word.</header>
+<main>
+<section id="setup" hidden>
+<label for="name">Your name as shown in Progress</label>
+<input id="name" type="text" placeholder="Surname, First name" autocomplete="off">
+<label for="filter">Find classes by term, title or ID</label>
+<input id="filter" type="text" placeholder="Show all classes">
+<label><input type="checkbox" id="all"> Select all visible classes</label>
+<div id="list"></div>
+<small>Check the term and class IDs before starting. Keep the eLMS tab selected in its window while we work.</small>
+<button id="start">Create report</button>
+</section>
+<section aria-live="polite">
+<b id="heading">Looking for classes…</b><p id="status"></p>
+<progress id="bar" hidden></progress>
+<button id="stop" class="light" hidden>Stop after this step</button>
+<button id="save" hidden>Download report ZIP</button>
+<button id="retry" hidden class="light">Retry outstanding items</button>
+<button id="reset" hidden class="light">Choose classes again</button>
+<details id="details" hidden><summary>Items to review</summary><ul id="issues"></ul></details>
+</section>
+<small>Only use your own instructor account. Results stay in this window until you download them. Closing it clears the session.</small>
+</main><script src="app.js"></script></html>

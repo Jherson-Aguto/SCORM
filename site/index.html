@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCORM Report Helper · For STI eLMS instructors</title>
+<meta name="description" content="Collect completed SCORM screenshots from your STI eLMS classes and download a Word report and checklist. Runs in your desktop browser.">
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,sans-serif;color:#19323b;background:#f9faf6}
+main,nav,footer{max-width:1140px;margin:auto;padding:0 32px}
+nav,footer,.brand,.links,.line,.actions{display:flex;align-items:center;gap:22px}nav,footer,.line{justify-content:space-between}
+nav{height:88px;border-bottom:1px solid #d9e0db}a{color:#076658;text-underline-offset:4px}
+nav a,.actions a{text-decoration:none;font-weight:650;font-size:15px}.brand{font-size:18px;font-weight:750;letter-spacing:-.6px;gap:10px}
+svg{vertical-align:middle}.hero{padding:88px 0;display:grid;grid-template-columns:1.07fr 1fr;gap:6%;align-items:center}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(40px,5.3vw,72px);line-height:1.04;letter-spacing:-.065em;font-weight:720;margin:20px 0 24px}
+em{font-style:normal;color:#08755f}.eyebrow{color:#08755f;font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+p,li{color:#465e63}p{max-width:55ch}.actions{margin:29px 0 12px;flex-wrap:wrap}
+.primary{padding:15px 21px;border-radius:10px;color:white;background:#076957;display:inline-block}
+.primary:hover{background:#07493f}small,footer{font-size:14px;color:#516669}
+.preview{background-color:#cce9de;background-image:radial-gradient(#9ccbbe 1px,transparent 1px);background-size:19px 19px;padding:58px 9%;border-radius:28px}
+.paper{background:white;border-radius:16px;box-shadow:0 17px 38px #14544920;padding:28px;font-size:14px}
+.paper h3{font-size:24px;letter-spacing:-1px;margin:8px 0 18px}.tag{background:#e0f5e7;color:#13654e;border-radius:6px;padding:3px 8px;font-size:12px}
+.track{background:#f9df9b;border-radius:12px;margin:10px 0 20px;overflow:hidden}.track div{height:9px;width:90%;background:#14886f}
+.file{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #e2ebe8}
+.file b{display:grid;place-items:center;width:44px;height:38px;background:#e5f0ff;border-radius:8px;color:#2856ab;font-size:11px}
+.file:nth-last-child(2) b{background:#fff0ce;color:#86530e}.file:last-child b{background:#e4f6f1;color:#126955}
+section{padding:54px 0;border-top:1px solid #d9e0db}h2{font-size:36px;letter-spacing:-1.6px;margin:6px 0 26px;line-height:1.2}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.num{display:inline-grid;place-items:center;border-radius:50%;width:34px;height:34px;background:#d7eee6;color:#08634f;font-weight:700;margin-bottom:12px}
+h3{letter-spacing:-.5px;margin-bottom:8px}.steps p,details p{font-size:16px}code{font-size:14px;color:#184e48;user-select:all;overflow-wrap:anywhere}
+details{padding:18px 0;border-bottom:1px solid #dde4df}summary{cursor:pointer;font-weight:650}details p{margin-top:10px;max-width:80ch}
+footer{padding-top:20px;padding-bottom:38px;flex-wrap:wrap}#mobile{display:none}
+@media(max-width:800px){.hero,.steps{grid-template-columns:1fr;gap:32px}.hero{padding:40px 0}main,nav,footer{padding-left:21px;padding-right:21px}.preview{padding:32px 6%}.paper{padding:20px}.links a:first-child{display:none}nav{height:72px}.brand{font-size:16px}.actions{gap:16px}h2{font-size:30px}.line{gap:8px}}
+@media(max-width:600px){#mobile{display:block;margin-top:14px;font-weight:600}}
+</style></head><body>
+<nav><div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#076957"/><path d="M10 10h16M10 17h8m-8 7h5m4-2 3 3 6-8" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/></svg>SCORM Report Helper</div><div class="links"><a href="#setup">Setup</a><a href="#help">Help</a></div></nav>
+<main><div class="hero"><div>
+<div class="eyebrow">For STI eLMS instructors</div>
+<h1>Your SCORM report, <em>ready in minutes.</em></h1>
+<p>Choose your classes and collect completed Progress screenshots in a Word document. A checklist shows what still needs your attention.</p>
+<div class="actions"><a class="primary" href="SCORM-Helper.zip" download>↓ &nbsp; Download extension</a><a href="#setup">How to install ↓</a></div>
+<small>Version 1.0.0 · Desktop Chrome and Edge · ZIP</small>
+<p id="mobile">Open this page on a computer to install the extension.</p></div>
+<div class="preview"><div class="paper"><div class="line"><span class="eyebrow">Example report</span><span class="tag">3 classes</span></div>
+<h3>SCORM progress</h3><div class="line"><strong>18 completed</strong><span>2 to review</span></div><div class="track"><div></div></div>
+<div class="file"><b>DOCX</b>Review.docx</div><div class="file"><b>HTML</b>Checklist.html</div><div class="file"><b>PNG</b>Screenshots / 18 files</div></div></div></div>
+<section id="setup"><div class="eyebrow">One-time setup</div><h2>Install on your computer</h2>
+<div class="steps"><div><span class="num">1</span><h3>Extract the download</h3><p>Download the ZIP above. On Windows, right-click it and choose <strong>Extract All</strong>. On Mac, double-click it. On Linux, choose <strong>Extract Here</strong>. Keep the extracted folder in Documents.</p></div>
+<div><span class="num">2</span><h3>Open Extensions</h3><p>Type <code>chrome://extensions</code> in Chrome’s address bar or <code>edge://extensions</code> in Edge. Press Enter and turn on <strong>Developer mode</strong>.</p></div>
+<div><span class="num">3</span><h3>Load the folder</h3><p>Click <strong>Load unpacked</strong>. Choose the extracted <strong>SCORM-Helper</strong> folder containing manifest.json. Pin SCORM Report Helper from the puzzle-piece menu.</p></div></div></section>
+<section><div class="eyebrow">Each time you need a report</div><h2>From Modules to Word</h2>
+<div class="steps"><div><span class="num">1</span><h3>Open a class</h3><p>Sign in to <a href="https://elms.sti.edu/" target="_blank" rel="noreferrer">STI eLMS</a> with your instructor account. Open Modules for one class. Click the extension in your browser toolbar.</p></div>
+<div><span class="num">2</span><h3>Choose your classes</h3><p>Enter your full name exactly as it appears in Progress. Check class IDs and terms, select classes and click <strong>Create report</strong>. Keep the eLMS tab selected and its window maximized.</p></div>
+<div><span class="num">3</span><h3>Save the results</h3><p>Click <strong>Download report ZIP</strong> before closing the helper. Extract it to open your Word file, checklist and images. Review screenshots before sharing.</p></div></div></section>
+<section id="help"><h2>Questions and troubleshooting</h2>
+<details><summary>Where does my information go?</summary><p>You sign in directly on eLMS. The extension reads the class links and Progress pages in the selected tab. It hides other rows before capturing and builds files in your browser. It sends no credentials or report data to this site. Keep your downloaded files private and close the helper before switching accounts.</p></details>
+<details><summary>What if a presentation is incomplete?</summary><p>The helper only reads status. It never plays activities or changes completion records. Open Checklist.html to review links. Use Retry outstanding items in the same helper window after resolving issues, or start a new report later.</p></details>
+<details><summary>Why are names or classes missing?</summary><p>Use the full Progress name, including middle initials, in the displayed order. Only classes linked on your Modules page are available. Check your account and class list. If a row is missing or more than one matches, the helper skips it. For layout errors, maximize the window and zoom out.</p></details>
+<details><summary>Which devices work?</summary><p>Use desktop Chrome or Edge on Windows, macOS or Linux. Phones and tablets are unsupported. If your institution blocks unpacked extensions, ask your IT team about approval.</p></details>
+<details><summary>How do I update or uninstall?</summary><p>This is a manual installation. To update, replace the contents of the extracted folder with the latest version and click Reload on the Extensions page. To uninstall, choose Remove there, then delete the folder.</p></details>
+</section></main><footer>Independent tool by Jherson Aguto · Unofficial STI eLMS utility<a href="#setup">Installation guide ↑</a></footer></body></html>

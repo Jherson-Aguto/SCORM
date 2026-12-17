@@ -1,0 +1,12 @@
+source/node_modules/
+.wrangler/
+*.log
+.env
+.env.*
+.dev.vars*
+*.xlsx
+*.docx
+report.json
+shots/
+instructor.txt
+SCORM_checklist.html
